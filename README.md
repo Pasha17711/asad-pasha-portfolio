@@ -1,6 +1,6 @@
 # Asad Pasha Chaudhry — Software engineering portfolio
 
-A responsive, static portfolio for Summer 2027 internship recruiting. Uthaan leads the story, followed by production websites, C++ systems work, experience, athletics, and education.
+A responsive, static portfolio for Summer 2027 internship recruiting. Selected work includes Uthaan (a previous school pilot, not currently in active school use), production websites, C++ systems work, experience, athletics, and education.
 
 ## Stack and local setup
 
@@ -39,7 +39,7 @@ Nothing has been deployed by this implementation.
 ## Content and assets
 
 - Resume: `Asad-Pasha-Chaudhry-Resume.pdf` at repository root. Existing PDF retained and linked in navigation, hero, and contact. Replace this exact file when updating it.
-- Project/contact URLs: ordinary links in `index.html`. Uthaan and HPS link to the supplied live sites. No JAFA URL or individual C++ repository URL was supplied, so none is fabricated. The GitHub link is explicitly a profile link.
+- Project/contact URLs: ordinary links in `index.html`. HPS links to its live website and public repository. Uthaan is described as a previous pilot rather than linked as an active product. No JAFA URL or individual C++ repository URL was supplied, so none is fabricated. The GitHub link is explicitly a profile link.
 - Social card: `assets/social-card.png`, 1200 × 630. Favicon: `assets/favicon.svg`.
 - The Uthaan diagram is explicitly conceptual architecture, not a screenshot. Other diagrams illustrate algorithms, not measured performance.
 - To configure a new public portfolio URL, change `SITE_URL` and rebuild; do not change the project URLs.
@@ -57,4 +57,4 @@ No React/shadcn/Tailwind dependencies were installed. The trajectory, navigation
 
 Visible content with JavaScript disabled; skip link; semantic landmarks; explicit focus outlines; native links; always-available mobile navigation; reduced-motion support. Motion uses transform/opacity or a one-time decorative SVG stroke. No scroll-jacking or essential information hidden behind interaction. System fonts eliminate font requests and font swaps. Browser downloads only HTML, CSS, JS, and favicon for the page; resume loads on demand.
 
-See `qa/RESULTS.md` for actual verification and limitations. Before sending applications, review the existing resume for currency, add public project-specific source links if available, and verify the final deployed social preview.
+See `qa/RESULTS.md` for actual verification and limitations. Before publishing this recruiting refresh, replace the bundled resume with a reviewed, accurate version, review the social-card image for outdated usage claims, and run the full local build and checks. The resume and social-card binaries have not been changed by this text-only update.
