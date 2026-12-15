@@ -9,5 +9,5 @@ for (const [, href] of html.matchAll(/href="([^"]+)"/g)) {
   else if (!/^(https:|mailto:)/.test(href)) await access(href);
 }
 assert((await readFile('Asad-Pasha-Chaudhry-Resume.pdf')).subarray(0, 5).toString() === '%PDF-', 'Resume is a PDF');
-for (const text of ['1,000+', '2,500+', 'Summer 2027', 'UC San Diego', 'C++']) assert(html.includes(text));
+for (const text of ['Previous school pilot', 'no longer in active school use', '2,500+', 'Summer 2027', 'UC San Diego', 'C++']) assert(html.includes(text));
 console.log('Passed: anchors, local links, unique IDs, h1, resume PDF, recruiting content.');
